@@ -33,7 +33,7 @@ LinkingTo:
     BH,
     Rcpp,
     RcppArmadillo
-SystemRequirements: C++ 17
+SystemRequirements: C++17
 VignetteBuilder: 
     knitr
 Config/testthat/edition: 3
