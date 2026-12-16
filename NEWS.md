@@ -1,3 +1,9 @@
+# RCDT 1.3.1
+
+* `SystemRequirements` now reads `C++17`. R does not recognise `C++ 17`, and
+recent R versions warn about it at install time.
+
+
 # RCDT 1.3.0 (2023-10-31)
 
 * The package does no longer depend on 'randomcoloR', but it now depends on 
